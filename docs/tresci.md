@@ -64,7 +64,7 @@ Lead: Kliknij osobę, żeby przeczytać, co mówi.
 Domyślnie rozwinięta pierwsza osoba.
 
 ## 6. Newsletter
-Newsletter co 2 tygodnie. / **Bez lania wody.** / Sprzedaż, zarządzanie i leadership w krótkich mailach, które piszę sam. / pole „Twój e-mail” / **Zapisz się**
+Newsletter co 2 tygodnie. / **Bez lania wody.** / Sprzedaż, zarządzanie i leadership w krótkich mailach. / link „Co dostajesz w newsletterze →” (do /newsletter/) / pole „Twój e-mail” / **Zapisz się**
 
 ## 7. Porozmawiajmy o **Twojej firmie.**
 - Lead: Cztery krótkie pytania. Mój zespół czyta każde zgłoszenie i umawia rozmowę, jeśli widzimy, że mogę pomóc.

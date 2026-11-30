@@ -17,3 +17,9 @@ export function esc(text) {
 
 /** nb() + esc() w jednym, do szablonów. */
 export const t = (text) => esc(nb(text));
+
+/** t() + wyróżnienie: *fraza* → <b>fraza</b> (pola z danymi z frazą pogrubioną w nagłówku). */
+export const rich = (text) => t(text).replace(/\*([^*]+)\*/g, '<b>$1</b>');
+
+/** Tekst bez znaczników wyróżnienia (np. do aria-label). */
+export const plain = (text) => String(text).replace(/\*/g, '');

@@ -1,0 +1,37 @@
+/* /newsletter/: hero z zapisem i zdjęciem */
+.nlp-hero { padding: 88px 0 120px; }
+.nlp-hero__grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(40px, 5vw, 80px); align-items: stretch; }
+.nlp-hero__title { margin-top: 28px; font-size: clamp(44px, 5vw, 78px); line-height: 1.02; }
+.nlp-hero__lead { margin-top: 28px; max-width: 520px; font-size: 18px; color: var(--text-2); }
+.nlp-hero .nl-card { margin-top: 48px; padding: 36px 40px 40px; max-width: 640px; }
+.nlp-hero .nl-card__step { min-height: 0; }
+.nlp-hero .nl-field { margin-top: 28px; }
+.nlp-hero .nl-card__step--done { min-height: 330px; }
+
+.nlp-photo { position: relative; min-height: 640px; border-radius: 26px; overflow: hidden; border: 1px solid var(--line); background: var(--card); }
+.nlp-photo .glow { inset: -15%; }
+.nlp-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; transform: scale(1.14); transform-origin: 50% 28%; }
+.nlp-photo .flute { position: absolute; top: 0; bottom: 0; left: 0; width: 32%; border-right: 1px solid rgba(238,232,222,.12); }
+.nlp-photo__tag {
+  position: absolute; left: 24px; right: 24px; bottom: 24px; padding: 22px 26px; border-radius: var(--r-glass);
+  background: rgba(11,10,9,.58); border: 1px solid var(--glass-line);
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+}
+.nlp-photo__tag small { display: block; font-size: 10px; font-weight: 600; letter-spacing: .28em; text-transform: uppercase; color: var(--gold); }
+.nlp-photo__tag b { display: block; margin-top: 8px; font-size: 19px; font-weight: 500; line-height: 1.35; }
+
+/* FAQ newslettera: długi tytuł w wąskiej kolumnie */
+.faq--nl .faq__side .h2 { font-size: clamp(30px, 2.8vw, 42px); overflow-wrap: break-word; }
+
+@media (max-width: 1100px) {
+  .nlp-hero__grid { grid-template-columns: 1fr; }
+  .nlp-photo { min-height: 520px; }
+}
+@media (max-width: 640px) {
+  .nlp-hero { padding: 48px 0 72px; }
+  .nlp-hero__title { font-size: 38px; }
+  .nlp-hero__lead { font-size: 16px; }
+  .nlp-hero .nl-card { padding: 24px 20px 28px; margin-top: 32px; }
+  .nlp-hero .nl-card__step--done { min-height: 0; }
+  .nlp-photo { min-height: 420px; }
+}

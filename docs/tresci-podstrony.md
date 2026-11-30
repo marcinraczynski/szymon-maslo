@@ -416,7 +416,8 @@ Te same teksty co w `docs/design-reference/`, w czytelnej formie: do poprawek Sz
 
 ### 3. Jeszcze nie teraz? **Zacznij od newslettera.**
 
-- Co dwa tygodnie. Sprzedaż, zarządzanie i leadership w krótkich mailach, które piszę sam.
+- Co dwa tygodnie. Sprzedaż, zarządzanie i leadership w krótkich mailach.
+- [link] Co dostajesz w newsletterze → /newsletter/
 - pole: Adres e-mail
 - przycisk: Zapisz się
 

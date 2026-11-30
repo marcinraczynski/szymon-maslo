@@ -22,14 +22,6 @@
 /* kreska pod hero jest już na hero, więc sekcja tuż pod nim jej nie powtarza */
 .hero.hero--sub + section { border-top: 0; }
 
-/* okruszki */
-.crumb ol { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-size: 12px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
-.crumb li { display: flex; gap: 10px; align-items: center; }
-.crumb li + li::before { content: "/"; color: var(--gold); }
-.crumb a { color: var(--muted); text-decoration: none; }
-.crumb a:hover { color: var(--gold); }
-.crumb [aria-current] { color: var(--text-2); }
-
 /* warianty zdjęć */
 .hero--startupy { --shot-pos: 50% 20%; }
 .hero--kontakt { --shot-pos: 60% 22%; }

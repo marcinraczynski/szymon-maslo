@@ -54,6 +54,9 @@ function animateCount(el) {
 export function initMotion() {
   if (!root.classList.contains('motion')) return;
 
+  // treść wpisu (w WP z edytora, bez atrybutów): każdy blok wchodzi spokojnym, krótkim ruchem
+  document.querySelectorAll('.prose > *').forEach((el) => { if (!el.hasAttribute('data-reveal')) el.dataset.reveal = 'soft'; });
+
   document.querySelectorAll('[data-split]').forEach(splitWords);
   document.querySelectorAll('[data-stagger]').forEach(setStaggerIndexes);
 
@@ -77,7 +80,7 @@ export function initMotion() {
   }, { rootMargin: '0px 0px -12% 0px', threshold: 0.12 });
 
   document.querySelectorAll('[data-reveal], [data-stagger], [data-split]').forEach((el) => {
-    if (!el.closest('.hero')) reveal.observe(el);
+    if (!el.closest('.hero, [data-intro]')) reveal.observe(el);
   });
   // Elementy na samym dole strony (napis w stopce) nigdy nie wejdą w strefę z ujemnym marginesem,
   // więc mają własny observer bez marginesu.
@@ -93,7 +96,8 @@ export function initMotion() {
   document.querySelectorAll('[data-section]').forEach((s) => visible.observe(s));
 
   // ----- intro hero -----
-  const hero = document.querySelector('.hero');
+  // hero strony głównej i podstron (.hero), nagłówek slim i hero landingu ([data-intro])
+  const hero = document.querySelector('.hero, [data-intro]');
   if (hero) {
     const cells = hero.querySelector('.hero__cells');
     if (cells) setStaggerIndexes(cells);
