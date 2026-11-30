@@ -5,7 +5,8 @@
 .nf__num {
   font-size: clamp(150px, 24vw, 360px); font-weight: 100; letter-spacing: -.06em; line-height: .9; font-variant-numeric: tabular-nums;
   background: linear-gradient(180deg, rgba(233,213,168,.95) 0%, rgba(214,184,138,.4) 60%, rgba(214,184,138,0) 100%);
-  -webkit-background-clip: text; background-clip: text; color: transparent;
+  -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
+  /* bez data-split: iOS Safari nie maluje gradientu przez transformowane spany */
 }
 .nf__title { margin-top: 12px; font-size: clamp(34px, 3.6vw, 54px); line-height: 1.1; }
 .nf .lead { margin-top: 24px; max-width: 460px; }

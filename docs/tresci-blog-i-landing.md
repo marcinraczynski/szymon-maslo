@@ -206,7 +206,6 @@ Teksty wyciągnięte z plików `design-reference/*.dc.html` w kolejności na str
 
 # Polityka **prywatności.**
 - Ostatnia aktualizacja: [data].
-- [Układ strony jest gotowy. Treść prawną uzupełnia klient albo jego prawnik. Nagłówki sekcji są standardowe, teksty w nawiasach kwadratowych to miejsca do uzupełnienia.]
 
 ### Sekcja 3
 
