@@ -9,6 +9,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 img { display: block; max-width: 100%; }
+[hidden] { display: none !important; }
 h1, h2, h3, p, ul, ol, figure, blockquote { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 a { color: var(--text); }
@@ -93,6 +94,14 @@ p, q, dd, .lead { text-wrap: pretty; }
 }
 .tlink:hover { color: var(--gold); border-color: var(--gold); }
 
+/* okruszki (hero podstron, wpis, newsletter, polityka) */
+.crumb ol { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-size: 12px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.crumb li { display: flex; gap: 10px; align-items: center; }
+.crumb li + li::before { content: "/"; color: var(--gold); }
+.crumb a { color: var(--muted); text-decoration: none; }
+.crumb a:hover { color: var(--gold); }
+.crumb [aria-current] { color: var(--text-2); }
+
 /* kropki sliderów */
 .dot { display: block; width: 8px; height: 8px; border-radius: 4px; background: rgba(238,232,222,.25); transition: width .4s, background .4s; }
 .dot.is-active { width: 26px; background: var(--gold); }
@@ -108,3 +117,6 @@ p, q, dd, .lead { text-wrap: pretty; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* notka o treści do uzupełnienia (Polityka, landing) */
+.draft-note { margin-top: 32px; padding: 18px 22px; border-radius: 14px; border: 1px dashed var(--line); font-size: 14px; line-height: 1.6; color: var(--muted); max-width: 720px; }

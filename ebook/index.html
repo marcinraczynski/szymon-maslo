@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pl" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pierwsza sprzedaż – e-book Szymona Masło</title>
+<meta name="description" content="E-book dla founderów i właścicieli firm na wczesnym etapie. Jak samodzielnie sprzedać pierwszym klientom i sprawdzić, czy ktoś za to zapłaci.">
+<meta name="robots" content="noindex, nofollow"><!-- wersja do akceptacji: usuń przy publikacji -->
+<meta name="theme-color" content="#050504">
+<meta property="og:title" content="Pierwsza sprzedaż – e-book Szymona Masło">
+<meta property="og:description" content="E-book dla founderów i właścicieli firm na wczesnym etapie. Jak samodzielnie sprzedać pierwszym klientom i sprawdzić, czy ktoś za to zapłaci.">
+<meta property="og:image" content="../assets/img/og.jpg">
+<link rel="icon" href="../assets/logo/oryginaly/logo-512.png">
+
+<!-- Font: na start Google Fonts, docelowo self-hosted woff2 (latin-ext) w assets/fonts + preload -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..800&amp;display=swap">
+
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/sections/landing.css">
+<link rel="stylesheet" href="../assets/css/sections/faq.css">
+<link rel="stylesheet" href="../assets/css/sections/cta.css">
+<link rel="stylesheet" href="../assets/css/sections/footer.css">
+<link rel="stylesheet" href="../assets/css/motion.css">
+<script>
+  /* Animacje tylko z JS i bez prefers-reduced-motion. Bezpiecznik: gdy main.js się nie wczyta w 3 s, pokaż wszystko. */
+  (function (h) {
+    h.classList.add('js');
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) h.classList.add('motion');
+    setTimeout(function () { if (!h.classList.contains('motion-ready')) h.classList.remove('motion'); }, 3000);
+  })(document.documentElement);
+</script>
+<script type="module" src="../assets/js/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#tresc">Przejdź do treści</a>
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<div class="site">
+<div class="site-frame" id="top">
+
+<div data-landing="ebook">
+<!-- ============ template-part: landing/hero (nagłówek minimalny, bez menu) ============ -->
+<div class="lp-hero" data-intro data-section="lp-hero">
+  <div class="lp-hero__bg" aria-hidden="true"><img src="../assets/img/hero-bg-korytarz-1280.webp" srcset="../assets/img/hero-bg-korytarz-768.webp 768w, ../assets/img/hero-bg-korytarz-1280.webp 1280w, ../assets/img/hero-bg-korytarz-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" decoding="async"></div>
+  <header class="lp-top">
+    <a class="lp-top__logo" href="../" aria-label="Szymon Masło, strona główna"><img src="../assets/logo/szymon-maslo-white.svg" width="150" height="38" alt=""></a>
+    <div class="lp-top__r"><a class="tlink" href="#w-srodku">Zajrzyj do środka</a><a class="btn" href="#zamow">Zamów e-book</a></div>
+  </header>
+  <div class="wrap lp-hero__in" id="tresc">
+    <div>
+      <h1 class="lp-hero__title thin" data-split>Pierwsza sprzedaż, <b>zanim zatrudnisz handlowca.</b></h1>
+      <p class="lead lp-hero__lead">E-book dla founderów i&nbsp;właścicieli firm na wczesnym etapie. Jak samodzielnie sprzedać pierwszym klientom i&nbsp;sprawdzić, czy ktoś za to zapłaci.</p>
+      <div class="lp-hero__ctas"><a class="btn" href="#zamow">Zamów e-book <svg width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a><a class="btn btn--ghost" href="#w-srodku">Zajrzyj do środka</a></div>
+      <dl class="lp-facts" data-lp="facts"></dl>
+    </div>
+    <div class="lp-book">
+      <div class="lp-book__stage">
+        <div class="lp-book__tilt" data-lp="pages">
+          <div class="lp-dev" role="img" aria-label="Okładka e-booka na tablecie"><span class="lp-dev__cam" aria-hidden="true"></span>
+            <div class="lp-dev__screen" data-lp="cover"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main>
+<!-- ============ template-part: landing/problem ============ -->
+<section class="sec" id="problem" aria-labelledby="pr-h" data-section="lp-problem">
+  <div class="wrap lp-story">
+    <div class="lp-story__l"><h2 class="h2 thin" id="pr-h" data-split>Masz produkt. <b>Nie masz jeszcze sprzedaży.</b></h2></div>
+    <div>
+      <div class="lp-sit" data-lp="situations" data-stagger></div>
+      <p class="lp-lesson" data-lp="lesson" data-reveal></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ template-part: landing/historia (przełom + liczby) ============ -->
+<section class="sec sec--flush-top" id="historia" aria-labelledby="hi-h" data-section="lp-turn">
+  <div class="wrap">
+    <div class="lp-turn" data-reveal="scale">
+      <div class="glow glow--3" aria-hidden="true"></div><div class="flute" aria-hidden="true"></div>
+      <div class="lp-turn__in">
+        <div>
+          <h2 class="lp-turn__title thin" id="hi-h" data-split>Zaczynałem od <b>pierwszej rozmowy z&nbsp;klientem.</b></h2>
+          <p data-reveal style="--delay:.3s">Pierwsze sprzedaże robiłem sam, bez zespołu i&nbsp;bez gotowych skryptów. [Krótka historia przełomu: moment, w&nbsp;którym sprzedaż przestała być przypadkiem i&nbsp;stała się powtarzalnym procesem.]</p>
+          <p data-reveal style="--delay:.4s">Te same kroki przekazałem zespołom, które zbudowałem. Teraz zapisałem je dla&nbsp;Ciebie.</p>
+        </div>
+        <div class="lp-nums" data-lp="numbers" data-stagger style="--delay:.3s"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ template-part: landing/w-srodku (rozdziały) ============ -->
+<section class="sec sec--flush-top" id="w-srodku" aria-labelledby="ws-h" data-section="lp-inside">
+  <div class="wrap lp-inside">
+    <div class="lp-inside__l"><h2 class="h2 thin" id="ws-h" data-split>W&nbsp;środku <b>znajdziesz.</b></h2><p class="lead" data-reveal style="--delay:.25s">Sześć rozdziałów, od&nbsp;sprawdzenia pomysłu po&nbsp;moment, w&nbsp;którym warto zatrudnić pierwszego handlowca. [Liczba rozdziałów do potwierdzenia.]</p></div>
+    <ul class="lp-chap" data-lp="chapters" data-stagger="left"></ul>
+  </div>
+</section>
+
+<!-- ============ template-part: landing/efekty ============ -->
+<section class="sec sec--flush-top" aria-labelledby="ef-h" data-section="lp-outcomes">
+  <div class="wrap">
+    <h2 class="h2 thin" id="ef-h" data-split>Po&nbsp;lekturze <b>będziesz mieć.</b></h2>
+    <div class="lp-three" data-lp="outcomes" data-stagger="scale"></div>
+  </div>
+</section>
+
+<!-- ============ template-part: landing/dla-kogo ============ -->
+<section class="sec sec--flush-top" aria-labelledby="dk-h" data-section="lp-for">
+  <div class="wrap">
+    <h2 class="h2 thin" id="dk-h" data-split>Dla kogo <b>jest ten e-book.</b></h2>
+    <div class="lp-yn">
+      <div class="lp-box lp-box--yes" data-reveal="left"><h3 class="thin">Dla Ciebie, <b>jeśli:</b></h3><ul data-lp="yes" data-stagger style="--delay:.3s"></ul></div>
+      <div class="lp-box lp-box--no" data-reveal="right" style="--delay:.12s"><h3 class="thin">Nie dla Ciebie, <b>jeśli:</b></h3><ul data-lp="no" data-stagger style="--delay:.45s"></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ template-part: landing/opinie ============ -->
+<section class="sec sec--flush-top" aria-labelledby="op-h" data-section="lp-quotes">
+  <div class="wrap">
+    <h2 class="h2 thin" id="op-h" data-split>Co mówią <b>czytelnicy.</b></h2>
+    <div class="lp-quotes" data-lp="quotes" data-stagger="scale"></div>
+  </div>
+</section>
+
+<!-- ============ template-part: landing/zamow (oferta + cena) ============ -->
+<section class="sec sec--flush-top" id="zamow" aria-labelledby="zm-h" data-section="lp-offer">
+  <div class="wrap lp-offer">
+    <div>
+      <h2 class="h2 thin" id="zm-h" data-split>Co <b>dostajesz.</b></h2>
+      <ul class="lp-get" data-lp="includes" data-stagger style="--delay:.2s"></ul>
+    </div>
+    <div class="lp-price" data-reveal="scale" style="--delay:.15s">
+      <div class="glow glow--4" aria-hidden="true"></div>
+      <small data-lp="product"></small>
+      <span class="lp-price__value" data-lp="price"></span>
+      <p class="lp-price__note" data-lp="price-note"></p>
+      <!-- Bramka płatności do ustalenia: href z data.js → landings.ebook.orderUrl -->
+      <a class="btn" href="#" data-lp-order>Zamów e-book <svg width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+      <ul data-lp="terms"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ template-part: landing/autor ============ -->
+<section class="sec sec--flush-top" aria-labelledby="au-h" data-section="lp-author">
+  <div class="wrap lp-author">
+    <div class="lp-ph" data-reveal="scale"><div class="glow glow--1" aria-hidden="true"></div><img src="../assets/img/bento-szymon-bezowy-800.webp" srcset="../assets/img/bento-szymon-bezowy-800.webp 800w, ../assets/img/bento-szymon-bezowy-1200.webp 1200w" sizes="(max-width: 1100px) 460px, 40vw" width="800" height="800" alt="Szymon Masło w&nbsp;beżowym garniturze" loading="lazy" decoding="async"><div class="flute" aria-hidden="true"></div></div>
+    <div>
+      <h2 class="h2 thin" id="au-h" data-split>Napisał <b>Szymon Masło.</b></h2>
+      <p class="lead" data-reveal style="--delay:.25s">Od sprzedaży do zarządu spółki. Zbudowałem zespoły sprzedażowe, które wygenerowały 250 mln zł obrotu w&nbsp;branży OZE, i&nbsp;przeszkoliłem ponad tysiąc handlowców. Dziś doradzam founderom i&nbsp;rozwijam własne firmy.</p>
+      <a class="tlink" href="../o-mnie/" data-reveal style="--delay:.35s">Poznaj Szymona <svg width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ template-part: landing/faq (pytania: data.js → landings.ebook.faq) ============ -->
+<section class="sec sec--flush-top faq" aria-labelledby="fq-h" data-lp-faq data-section="faq">
+  <div class="wrap faq__grid">
+    <div class="faq__side"><h2 class="h2 thin" id="fq-h" data-split>Pytania <b>przed zakupem.</b></h2><p class="lead" data-reveal style="--delay:.25s">Najczęstsze wątpliwości. Jeśli nie znajdziesz odpowiedzi, <a href="../kontakt/#formularz">napisz</a>.</p></div>
+    <div class="faq__list" data-faq-list data-stagger="fade"></div>
+  </div>
+</section>
+
+<!-- ============ template-part: landing/cta ============ -->
+<section class="sec sec--flush-top" aria-labelledby="cta-h" data-section="cta">
+  <div class="wrap">
+    <div class="cta-box" data-reveal="scale">
+      <div class="glow glow--4" aria-hidden="true"></div><div class="flute" aria-hidden="true"></div>
+      <div class="cta-box__in">
+        <h2 class="cta-box__title thin" id="cta-h" data-split>Pierwsza sprzedaż <b>zaczyna się od&nbsp;rozmowy.</b></h2>
+        <div class="cta-box__btns" data-reveal style="--delay:.35s"><a class="btn" href="#zamow">Zamów e-book <svg width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a><a class="btn btn--ghost" href="../newsletter/">Zapisz się na newsletter</a></div>
+      </div>
+    </div>
+    <p class="draft-note" data-reveal>Treść przykładowa. Temat e-booka, tytuł, rozdziały, dodatki, opinie i&nbsp;warunki sprzedaży do ustalenia z&nbsp;klientem. Elementy w&nbsp;[…] to miejsca do uzupełnienia.</p>
+  </div>
+</section>
+</main>
+
+<!-- przyklejony pasek z ceną (≤900 px), ukryty przy hero i sekcji #zamow -->
+<div class="lp-sticky is-hidden" inert><b data-lp="price"></b><a class="btn" href="#zamow">Zamów e-book</a></div>
+</div>
+
+<!-- ============ footer.php ============ -->
+<footer class="footer lp-footer">
+  <div class="wrap footer__row" data-stagger="fade">
+    <a href="../" class="footer__logo" aria-label="Szymon Masło, strona główna"><img src="../assets/logo/szymon-maslo-white.svg" width="150" height="38" alt="" loading="lazy"></a>
+    <nav class="footer__nav" aria-label="Stopka"><a href="../wspolpraca/">Współpraca</a><a href="../startupy/">Startupy</a><a href="../o-mnie/">O mnie</a><a href="../blog/">Blog</a><a href="../kontakt/">Kontakt</a></nav>
+    <div class="footer__social"><a href="https://www.linkedin.com/in/szymonmaslo/" rel="noopener" target="_blank">LinkedIn</a><a href="https://www.instagram.com/szymon_maslovsky" rel="noopener" target="_blank">Instagram</a></div>
+  </div>
+  <div class="wrap footer__bottom"><span>© 2026 Szymon Masło Consulting</span><a href="../polityka-prywatnosci/">Polityka prywatności</a></div>
+  <div class="footer__giant-box" aria-hidden="true" data-reveal-box><div class="footer__giant"><span>Szymon </span><b>Masło</b></div></div>
+</footer>
+
+</div>
+</div>
+</body>
+</html>

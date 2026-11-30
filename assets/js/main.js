@@ -1,9 +1,12 @@
-import { paths, pathsDefault, people, peopleDefault, applyForm, startupForm, contactForm, faq } from './data.js';
+import { paths, pathsDefault, people, peopleDefault, applyForm, startupForm, contactForm, faq, posts, postsPerPage, media, landings } from './data.js';
 import { initPathsSlider } from './components/paths-slider.js';
 import { initResultsCarousel } from './components/results-carousel.js';
 import { initPeople } from './components/people.js';
 import { initApplyWizard, initPreselectLinks } from './components/apply-wizard.js';
-import { initNewsletter } from './components/newsletter.js';
+import { initNewsletter, initNewsletterCard } from './components/newsletter.js';
+import { initPostList, initRelated, renderMedia } from './components/posts.js';
+import { initToc } from './components/toc.js';
+import { initLanding } from './components/landing.js';
 import { initMobileMenu } from './components/mobile-menu.js';
 import { initStickyHeader } from './components/sticky-header.js';
 import { renderCareer } from './components/career.js';
@@ -22,6 +25,7 @@ const on = (sel, fn) => { const el = $(sel); if (el) fn(el); };
 initMobileMenu([...document.querySelectorAll('[data-mmenu-open]')], $('#mobile-menu'));
 initStickyHeader($('[data-stickybar]'), $('.topbar'));
 document.querySelectorAll('[data-newsletter]').forEach(initNewsletter);
+document.querySelectorAll('[data-nl-card]').forEach(initNewsletterCard);
 
 // strona główna
 on('#liczby', initResultsCarousel);
@@ -32,6 +36,15 @@ on('#opinie', (el) => initPeople(el, { people, initial: peopleDefault }));
 // podstrony
 on('[data-chapters]', renderChapters);
 document.querySelectorAll('[data-faq]').forEach((el) => initFaq(el, faq[el.dataset.faq]));
+
+// blog, wpis, polityka
+on('[data-posts]', (el) => initPostList(el, { posts, perPage: postsPerPage }));
+document.querySelectorAll('[data-related]').forEach((el) => initRelated(el, { posts }));
+on('[data-media]', (el) => renderMedia(el, { media }));
+document.querySelectorAll('[data-toc]').forEach(initToc);
+
+// landing ofertowy: konfiguracja wybierana atrybutem data-landing
+on('[data-landing]', (el) => initLanding(el, landings[el.dataset.landing]));
 
 // formularze: konfiguracja wybierana atrybutem data-apply-config
 const forms = { apply: applyForm, startup: startupForm, contact: contactForm };

@@ -1,0 +1,74 @@
+/* Blog: nagłówek listy, okładka typograficzna, wyróżniony wpis, karty wpisów, „Zobacz więcej” */
+.blog-head { text-align: center; margin-bottom: 64px; }
+.blog-head .lead { margin: 24px auto 0; }
+.blog-more { display: flex; justify-content: center; margin-top: 48px; }
+.blog-more[hidden] { display: none; }
+
+/* ----- okładka typograficzna: poświata + szkło + duży cienki napis (bez zdjęć) -----
+   Słowo i wariant poświaty (1–4) pochodzą z danych wpisu (w WP: pola „słowo okładki” i „wariant glow”). */
+.tcover { position: relative; overflow: hidden; background: var(--card); }
+.tcover .glow { inset: -20%; transition: transform 1.4s var(--ease-out); }
+.tcover .flute { position: absolute; inset: 0; }
+.tcover__word {
+  position: absolute; z-index: 1; left: 44px; right: 44px; bottom: 40px;
+  font-size: clamp(56px, 6.4vw, 104px); font-weight: 100; letter-spacing: -.045em; line-height: .95; color: rgba(238,232,222,.92);
+}
+
+/* ----- wyróżniony wpis ----- */
+.post-feat {
+  position: relative; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); min-height: 560px;
+  border-radius: 26px; background: var(--card); border: 1px solid var(--line); overflow: hidden;
+  text-decoration: none; color: var(--text); transition: border-color .5s;
+}
+.post-feat:hover { border-color: var(--gold); color: var(--text); }
+.post-feat .tcover { border-right: 1px solid var(--line2); }
+.post-feat__txt { display: flex; flex-direction: column; padding: 72px 64px 64px; }
+.post-feat__title { margin-top: 40px; font-size: clamp(30px, 2.8vw, 44px); line-height: 1.14; }
+.post-feat__txt > p { margin-top: 28px; max-width: 480px; font-size: 17px; line-height: 1.8; color: var(--text-2); }
+.post-go { padding-top: 48px; margin-top: auto; }
+.post-feat:hover .tlink, .post-card:hover .tlink { color: var(--gold); border-color: var(--gold); }
+.tlink svg { transition: transform .4s var(--ease-out); }
+.post-feat:hover .tlink svg, .post-card:hover .tlink svg { transform: translateX(4px); }
+
+.post-meta { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.post-meta small { font-size: 11px; font-weight: 600; letter-spacing: .26em; text-transform: uppercase; color: var(--gold); }
+.post-meta time, .post-meta i { font-style: normal; font-size: 13px; color: var(--muted); }
+
+/* ----- siatka kart ----- */
+.post-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
+.post-grid--flush { margin-top: 0; }
+.post-card {
+  display: flex; flex-direction: column; border-radius: 26px; background: var(--card); border: 1px solid var(--line2);
+  overflow: hidden; text-decoration: none; color: var(--text); transition: border-color .5s;
+}
+.post-card:hover { border-color: var(--line); color: var(--text); }
+.post-card .tcover { height: 240px; border-bottom: 1px solid var(--line2); }
+.post-card .tcover__word { left: 36px; right: 36px; bottom: 28px; font-size: clamp(40px, 4vw, 64px); line-height: 1; letter-spacing: -.04em; }
+.post-card__txt { display: flex; flex-direction: column; flex: 1; padding: 40px 40px 44px; }
+.post-card__title { margin-top: 26px; font-size: 25px; font-weight: 300; letter-spacing: -.01em; line-height: 1.3; }
+.post-card__txt > p { margin-top: 16px; font-size: 15px; line-height: 1.7; color: var(--muted); }
+.post-card .post-go { padding-top: 36px; }
+
+/* hover: poświata przesuwa się, napis lekko podjeżdża (tylko transform) */
+.tcover__word { transition: transform 1s var(--ease-out); }
+.post-feat:hover .tcover .glow, .post-card:hover .tcover .glow { transform: translate3d(-5%, 4%, 0) scale(1.12); }
+.post-feat:hover .tcover__word, .post-card:hover .tcover__word { transform: translate3d(0, -6px, 0); }
+
+@media (max-width: 1100px) {
+  .post-feat { grid-template-columns: 1fr; }
+  .post-feat .tcover { min-height: 320px; border-right: 0; border-bottom: 1px solid var(--line2); }
+  .post-feat__txt { padding: 48px 40px; }
+  .post-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .blog-head { margin-bottom: 36px; }
+  .blog-more { margin-top: 32px; }
+  .post-feat .tcover { min-height: 240px; }
+  .tcover__word { left: 24px; right: 24px; bottom: 24px; }
+  .post-feat__txt { padding: 32px 24px; }
+  .post-feat__title { margin-top: 28px; }
+  .post-card .tcover { height: 190px; }
+  .post-card .tcover__word { left: 24px; right: 24px; }
+  .post-card__txt { padding: 28px 24px 32px; }
+  .post-card__title { font-size: 22px; }
+}

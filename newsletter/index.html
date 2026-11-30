@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="pl" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newsletter – Szymon Masło</title>
+<meta name="description" content="Lekcje na maila co dwa tygodnie. Sprzedaż, zarządzanie i leadership w krótkich mailach.">
+<meta name="robots" content="noindex, nofollow"><!-- wersja do akceptacji: usuń przy publikacji -->
+<meta name="theme-color" content="#050504">
+<meta property="og:title" content="Newsletter – Szymon Masło">
+<meta property="og:description" content="Lekcje na maila co dwa tygodnie. Sprzedaż, zarządzanie i leadership w krótkich mailach.">
+<meta property="og:image" content="../assets/img/og.jpg">
+<link rel="icon" href="../assets/logo/oryginaly/logo-512.png">
+
+<!-- Font: na start Google Fonts, docelowo self-hosted woff2 (latin-ext) w assets/fonts + preload -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..800&amp;display=swap">
+<link rel="preload" as="image" type="image/webp" href="../assets/img/bento-szymon-bezowy-1200.webp" imagesrcset="../assets/img/bento-szymon-bezowy-800.webp 800w, ../assets/img/bento-szymon-bezowy-1200.webp 1200w" imagesizes="(max-width: 1100px) 100vw, 42vw">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/sections/header.css">
+<link rel="stylesheet" href="../assets/css/sections/slim.css">
+<link rel="stylesheet" href="../assets/css/sections/apply.css">
+<link rel="stylesheet" href="../assets/css/sections/nl-signup.css">
+<link rel="stylesheet" href="../assets/css/sections/nl-page.css">
+<link rel="stylesheet" href="../assets/css/sections/sectors.css">
+<link rel="stylesheet" href="../assets/css/sections/band.css">
+<link rel="stylesheet" href="../assets/css/sections/faq.css">
+<link rel="stylesheet" href="../assets/css/sections/cta.css">
+<link rel="stylesheet" href="../assets/css/sections/footer.css">
+<link rel="stylesheet" href="../assets/css/motion.css">
+<script>
+  /* Animacje tylko z JS i bez prefers-reduced-motion. Bezpiecznik: gdy main.js się nie wczyta w 3 s, pokaż wszystko. */
+  (function (h) {
+    h.classList.add('js');
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) h.classList.add('motion');
+    setTimeout(function () { if (!h.classList.contains('motion-ready')) h.classList.remove('motion'); }, 3000);
+  })(document.documentElement);
+</script>
+<script type="module" src="../assets/js/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#tresc">Przejdź do treści</a>
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<div class="site">
+<div class="site-frame" id="top">
+
+<!-- ============ header.php (wariant slim: podstrona bez hero) ============ -->
+<div class="slim" data-intro>
+  <div class="slim__bg" aria-hidden="true"><img src="../assets/img/hero-bg-korytarz-1280.webp" srcset="../assets/img/hero-bg-korytarz-768.webp 768w, ../assets/img/hero-bg-korytarz-1280.webp 1280w" sizes="100vw" width="1280" height="720" alt="" decoding="async"></div>
+  <header class="topbar">
+    <a class="topbar__logo" href="../" aria-label="Szymon Masło, strona główna"><img src="../assets/logo/szymon-maslo-white.svg" width="142" height="36" alt=""></a>
+    <nav class="topbar__nav" aria-label="Główna nawigacja">
+      <a href="../wspolpraca/">Współpraca</a>
+      <a href="../startupy/">Startupy</a>
+      <a href="../o-mnie/">O mnie</a>
+      <a href="../blog/">Blog</a>
+      <a href="../kontakt/">Kontakt</a>
+    </nav>
+    <div class="topbar__actions">
+      <a class="btn btn--ghost topbar__cta" href="../kontakt/#formularz">Porozmawiajmy</a>
+      <button class="topbar__menu-btn" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-menu" data-mmenu-open><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 9h16M4 15h16"/></svg></button>
+    </div>
+  </header>
+</div>
+
+<main id="tresc">
+<!-- ============ template-part: newsletter/hero (zapis) ============ -->
+<section class="nlp-hero" id="zapis" aria-labelledby="nlp-h">
+  <div class="wrap nlp-hero__grid">
+    <div>
+      <div data-reveal><nav class="crumb" aria-label="Okruszki"><ol><li><a href="../">Strona główna</a></li><li><span aria-current="page">Newsletter</span></li></ol></nav></div>
+      <h1 class="nlp-hero__title thin" id="nlp-h" data-split style="--delay:.1s">Lekcje na&nbsp;maila <b>co dwa tygodnie.</b></h1>
+      <p class="lead nlp-hero__lead" data-reveal style="--delay:.35s">Sprzedaż, zarządzanie i&nbsp;leadership w&nbsp;krótkich mailach. Bez lania wody, prosto na skrzynkę.</p>
+      <!-- Akcja do podmiany po wyborze narzędzia: zmień action/method i usuń data-newsletter-mock -->
+    <form class="apply__card nl-card" action="#" method="post" novalidate data-nl-card data-newsletter-mock data-source="newsletter" aria-label="Zapis do newslettera" data-reveal="scale" style="--delay:.2s">
+      <div class="nl-card__step" data-nl-step="form">
+        <div class="apply__card-top"><small>Newsletter</small><small>Za darmo</small></div>
+        <label class="nl-field"><span>E-mail</span><input type="email" name="email" autocomplete="email" placeholder="Twój e-mail" required aria-describedby="nlp-err-email"><em class="apply__error" id="nlp-err-email" data-nl-error="email" aria-live="polite"></em></label>
+        <div>
+          <label class="nl-consent"><input type="checkbox" name="consent" required aria-describedby="nlp-err-consent"><span>Zgadzam się na&nbsp;otrzymywanie newslettera. Mogę wypisać się jednym kliknięciem. Szczegóły w&nbsp;<a href="../polityka-prywatnosci/">polityce prywatności</a>.</span></label>
+          <em class="apply__error" id="nlp-err-consent" data-nl-error="consent" aria-live="polite"></em>
+        </div>
+        <div class="apply__nav"><small>Co dwa tygodnie, bez spamu.</small><button class="btn" type="submit">Zapisz się</button></div>
+      </div>
+      <div class="nl-card__step nl-card__step--done" data-nl-step="done" hidden>
+        <div>
+          <h2 class="apply__done-title thin" tabindex="-1" data-nl-heading>Dziękuję. <b>Do zobaczenia w&nbsp;skrzynce.</b></h2>
+          <p class="apply__done-text">Pierwszy mail dostaniesz przy najbliższej wysyłce.</p>
+        </div>
+        <div class="apply__nav"><button class="apply__back" type="button" data-nl-again>Zapisz inny adres</button></div>
+      </div>
+    </form>
+    </div>
+    <div class="nlp-photo" data-reveal="fade" style="--delay:.15s">
+      <div class="glow glow--1" aria-hidden="true"></div>
+      <img src="../assets/img/bento-szymon-bezowy-1200.webp" srcset="../assets/img/bento-szymon-bezowy-800.webp 800w, ../assets/img/bento-szymon-bezowy-1200.webp 1200w" sizes="(max-width: 1100px) 100vw, 42vw" width="1200" height="1200" alt="Szymon Masło w&nbsp;beżowym garniturze, z&nbsp;założonymi rękami" fetchpriority="high">
+      <div class="flute" aria-hidden="true"></div>
+      <div class="nlp-photo__tag"><small>Autor</small><b>Za każdy mail odpowiadam osobiście.</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ template-part: newsletter/co-dostajesz ============ -->
+<section class="sec sec--flush-top" aria-labelledby="co-h" data-section="nl-topics">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2 class="h2 thin" id="co-h" data-split>Co dostajesz <b>w&nbsp;mailach.</b></h2></div>
+      <p class="lead" data-reveal style="--delay:.25s">Esencja praktycznych lekcji z&nbsp;firm, które współtworzę i&nbsp;prowadzę na co dzień.</p>
+    </div>
+    <div class="sectors sectors--three" data-stagger="scale">
+      <div class="sectors__item"><span class="sectors__n">01</span><h3>Sprzedaż</h3><p>Gotowe schematy sprzedażowe i&nbsp;organizacyjne.</p></div>
+      <div class="sectors__item"><span class="sectors__n">02</span><h3>Zarządzanie</h3><p>Strategie skalowania zespołów handlowych.</p></div>
+      <div class="sectors__item"><span class="sectors__n">03</span><h3>Leadership</h3><p>Praktyczne lekcje z&nbsp;życia lidera, mentora i&nbsp;CEO.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ template-part: newsletter/dla-kogo (pas z cytatem) ============ -->
+<section class="band" aria-label="Dla kogo" data-section="band">
+  <div class="band__bg" aria-hidden="true"><img src="../assets/img/hero-bg-korytarz-1280.webp" srcset="../assets/img/hero-bg-korytarz-768.webp 768w, ../assets/img/hero-bg-korytarz-1280.webp 1280w" sizes="100vw" width="1280" height="720" alt="" loading="lazy" decoding="async"></div>
+  <div class="band__shade" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="eyebrow" data-reveal>Dla kogo</span>
+    <p class="band__text" data-split>Dla właścicieli firm, menedżerów i&nbsp;liderów, którzy chcą działać <b>mądrzej, a&nbsp;nie ciężej.</b></p>
+  </div>
+</section>
+
+<!-- ============ template-part: newsletter/faq (pytania: data.js → faq.newsletter) ============ -->
+<section class="sec faq faq--nl" aria-labelledby="faq-h" data-faq="newsletter" data-section="faq">
+  <div class="wrap faq__grid">
+    <div class="faq__side">
+      <h2 class="h2 thin" id="faq-h" data-split>Co musisz wiedzieć <b>o&nbsp;newsletterze?</b></h2>
+    </div>
+    <div class="faq__list" data-faq-list data-stagger="fade"></div>
+  </div>
+</section>
+
+<!-- ============ template-part: newsletter/cta (karta CTA z formularzem) ============ -->
+<section class="sec sec--flush-top" id="dolacz" aria-labelledby="cta-h" data-section="cta">
+  <div class="wrap">
+    <div class="cta-box" data-reveal="scale">
+      <div class="glow glow--4" aria-hidden="true"></div><div class="flute" aria-hidden="true"></div>
+      <div class="cta-box__in">
+        <h2 class="cta-box__title thin" id="cta-h" data-split>Dołącz <b>do newslettera.</b></h2>
+        <!-- Akcja do podmiany po wyborze narzędzia: zmień action/method i usuń data-newsletter-mock -->
+        <form class="cta-box__form" action="#" method="post" data-newsletter data-newsletter-mock data-source="newsletter-cta" data-reveal style="--delay:.35s">
+          <label><span class="visually-hidden">Adres e-mail</span><input type="email" name="email" placeholder="Twój e-mail" autocomplete="email" required></label>
+          <button class="btn" type="submit">Zapisz się</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ footer.php ============ -->
+<footer class="footer">
+  <div class="wrap footer__row" data-stagger="fade">
+    <a href="../" class="footer__logo" aria-label="Szymon Masło, strona główna"><img src="../assets/logo/szymon-maslo-white.svg" width="150" height="38" alt="" loading="lazy"></a>
+    <nav class="footer__nav" aria-label="Stopka"><a href="../wspolpraca/">Współpraca</a><a href="../startupy/">Startupy</a><a href="../o-mnie/">O mnie</a><a href="../blog/">Blog</a><a href="../kontakt/">Kontakt</a></nav>
+    <div class="footer__social"><a href="https://www.linkedin.com/in/szymonmaslo/" rel="noopener" target="_blank">LinkedIn</a><a href="https://www.instagram.com/szymon_maslovsky" rel="noopener" target="_blank">Instagram</a></div>
+  </div>
+  <div class="wrap footer__bottom"><span>© 2026 Szymon Masło Consulting</span><a href="../polityka-prywatnosci/">Polityka prywatności</a></div>
+  <div class="footer__giant-box" aria-hidden="true" data-reveal-box><div class="footer__giant"><span>Szymon </span><b>Masło</b></div></div>
+</footer>
+
+</div>
+</div>
+
+<!-- ============ Pasek po przewinięciu (header.php, wariant sticky) ============ -->
+<div class="stickybar" data-stickybar>
+  <div class="stickybar__in">
+    <a class="topbar__logo" href="../" aria-label="Szymon Masło, strona główna"><img src="../assets/logo/szymon-maslo-white.svg" width="142" height="36" alt=""></a>
+    <nav class="topbar__nav" aria-label="Nawigacja w pasku">
+      <a href="../wspolpraca/">Współpraca</a>
+      <a href="../startupy/">Startupy</a>
+      <a href="../o-mnie/">O mnie</a>
+      <a href="../blog/">Blog</a>
+      <a href="../kontakt/">Kontakt</a>
+    </nav>
+    <div class="topbar__actions">
+      <a class="btn topbar__cta" href="../kontakt/#formularz">Porozmawiajmy</a>
+      <button class="topbar__menu-btn" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-menu" data-mmenu-open><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 9h16M4 15h16"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ Menu mobilne ============ -->
+<dialog class="mmenu" id="mobile-menu" aria-label="Menu">
+  <div class="mmenu__panel" tabindex="-1" autofocus>
+    <div class="mmenu__flute flute" aria-hidden="true"></div>
+    <div class="mmenu__top">
+      <a href="../"><img src="../assets/logo/szymon-maslo-white.svg" width="142" height="36" alt="Szymon Masło, strona główna"></a>
+      <button class="mmenu__close" type="button" aria-label="Zamknij menu" data-mmenu-close><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <nav class="mmenu__nav" aria-label="Menu mobilne">
+      <a href="../wspolpraca/" style="--i:0">Współpraca <small>01</small></a>
+      <a href="../startupy/" style="--i:1">Startupy <small>02</small></a>
+      <a href="../o-mnie/" style="--i:2">O mnie <small>03</small></a>
+      <a href="../blog/" style="--i:3">Blog <small>04</small></a>
+      <a href="../kontakt/" style="--i:4">Kontakt <small>05</small></a>
+    </nav>
+    <div class="mmenu__foot">
+      <a class="btn" href="../kontakt/#formularz">Porozmawiajmy <svg width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+      <div class="mmenu__social"><a href="https://www.linkedin.com/in/szymonmaslo/" rel="noopener" target="_blank">LinkedIn</a><a href="https://www.instagram.com/szymon_maslovsky" rel="noopener" target="_blank">Instagram</a></div>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>
